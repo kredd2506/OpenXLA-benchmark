@@ -14,7 +14,7 @@ about: >
     results are forthcoming pending hardware access.
 
 master_repo: false
-url: "https://manishreddy.github.io/OpenXLA-benchmark"
+url: "https://kredd2506.github.io/OpenXLA-benchmark"
 markdown: kramdown
 highlighter: rouge
 
@@ -31,7 +31,7 @@ owner:
   avatar:         "https://www.gravatar.com/avatar/?d=mp&s=240"
   email:          "kreddy.manish@gmail.com"
   twitter:
-  github:         https://github.com/manishreddy
+  github:         https://github.com/kredd2506
   stackexchange:
   linkedin:
   google_plus:

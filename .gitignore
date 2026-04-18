@@ -16,5 +16,8 @@ Gemfile.lock
 *.bbl
 *.blg
 
-# Local backups kept out of the shared repo
+# Local backups and personal notes kept out of the shared repo
 paper1_v1_backup.tex
+contributions-and-learnings-langextract.md
+gpu-tpu-benchmarking-learnings.md
+openxla-contributions.md
